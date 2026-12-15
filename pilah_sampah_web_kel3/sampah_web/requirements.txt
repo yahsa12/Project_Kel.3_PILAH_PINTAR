@@ -1,0 +1,5 @@
+streamlit
+ultralytics     # pip install -U ultralytics (versi yang mendukung YOLO26)
+pillow
+pandas
+opencv-python   # untuk webcam live

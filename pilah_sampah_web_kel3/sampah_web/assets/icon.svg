@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ddc84"/>
+      <stop offset="1" stop-color="#17804a"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d7f5e3"/>
+    </linearGradient>
+  </defs>
+  <!-- badge -->
+  <rect x="8" y="8" width="496" height="496" rx="118" fill="url(#bg)"/>
+  <g transform="translate(0,-22)">
+  <!-- bingkai pemindai (scan) -->
+  <g fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <path d="M108 190 V132 a24 24 0 0 1 24 -24 H190"/>
+    <path d="M322 108 H380 a24 24 0 0 1 24 24 V190"/>
+    <path d="M404 322 V380 a24 24 0 0 1 -24 24 H322"/>
+    <path d="M190 404 H132 a24 24 0 0 1 -24 -24 V322"/>
+  </g>
+  <!-- daun -->
+  <path d="M168 330 C150 224 228 150 352 150 C362 276 292 352 168 330 Z" fill="url(#leaf)"/>
+  <path d="M176 322 C225 275 275 230 330 178" fill="none" stroke="#1f8a4c" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="330" cy="178" r="13" fill="#1f8a4c"/>
+  </g>
+  <!-- empat jenis sampah -->
+  <circle cx="190" cy="446" r="17" fill="#2e9e5b" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="240" cy="446" r="17" fill="#f2c200" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="290" cy="446" r="17" fill="#8a97a0" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="340" cy="446" r="17" fill="#e5484d" stroke="#ffffff" stroke-width="6"/>
+</svg>
